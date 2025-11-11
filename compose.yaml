@@ -1,0 +1,18 @@
+name: myproject
+
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+  db:
+    image: mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db #เก็บข้อมูลจริงของ mongoDB
+      - mongo-configdb:/data/configdb #เก็บข้อมูลการตั้งค่าของ mongoDB
+
+volumes:
+  mongo-data:
+  mongo-configdb:

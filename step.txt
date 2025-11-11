@@ -1,0 +1,5 @@
+- ติดตั้ง python 3.13
+- ติดตั่ง package
+- soutce code
+- port = 5000
+- python app.py
